@@ -125,9 +125,50 @@ Tests use an in-memory MongoDB so they never touch the Atlas database. The first
 
 ### Test report
 
-```
-<paste the real output of `npm run test:coverage` here>
-```
+C:\Users\Admin\Downloads\ticket-booking\backend>npm run test:coverage
+
+> ticket-booking-backend@1.0.0 test:coverage
+> jest --runInBand --coverage
+
+ PASS  tests/bookings.test.ts (44.68 s)
+ PASS  tests/events.test.ts (11.11 s)
+ PASS  tests/auth.test.ts (6.712 s)
+--------------------|---------|----------|---------|---------|-------------------
+File                | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+--------------------|---------|----------|---------|---------|-------------------
+All files           |    94.9 |     74.6 |   93.33 |   96.96 |
+ src                |   98.27 |       60 |      90 |     100 |
+  app.ts            |   94.73 |      100 |      50 |     100 |
+  errors.ts         |     100 |       50 |     100 |     100 | 8
+  validation.ts     |     100 |    66.66 |     100 |     100 | 10
+ src/config         |     100 |       50 |     100 |     100 |
+  env.ts            |     100 |       50 |     100 |     100 | 5-9
+ src/middleware     |   81.25 |       75 |   83.33 |   81.48 |
+  auth.ts           |   94.44 |      100 |     100 |   92.85 | 23
+  error.ts          |   64.28 |       50 |      75 |   69.23 | 10,18-20
+ src/models         |     100 |      100 |     100 |     100 |
+  Booking.ts        |     100 |      100 |     100 |     100 |
+  Event.ts          |     100 |      100 |     100 |     100 |
+  User.ts           |     100 |      100 |     100 |     100 |
+ src/routes         |     100 |       50 |     100 |     100 |
+  auth.ts           |     100 |      100 |     100 |     100 |
+  bookings.ts       |     100 |      100 |     100 |     100 |
+  events.ts         |     100 |       50 |     100 |     100 | 21
+ src/services       |   94.11 |    83.33 |   94.44 |   97.82 |
+  authService.ts    |     100 |      100 |     100 |     100 |
+  bookingService.ts |   92.68 |    91.66 |     100 |   93.54 | 38-39
+  eventService.ts   |   92.98 |       75 |      90 |     100 | 9,36-37,73-80
+--------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 3 passed, 3 total
+Tests:       32 passed, 32 total
+Snapshots:   0 total
+Time:        65.442 s, estimated 88 s
+Ran all test suites.
+
+Result: 3 test suites, 32 tests passed. Statement coverage 94.9%.
+
+![Tests](docs/screenshots/tests.png)
 
 ## My AI Usage
 
